@@ -1,3 +1,4 @@
+    
 
 <!DOCTYPE html>
 <html lang="pt-BR">
@@ -40,14 +41,13 @@ button:hover {
     <h1>Bem-vindo ao Wi‑Fi da Star Festas & Eventos</h1>
     <p>Siga nosso Instagram para liberar seu acesso gratuito</p>
 
-    <a href="https://www.instagram.com/star.festaseeventos?igsh=ejByMXRoNTlmdmR2&utm_source=qr" target="_blank">
+    <a href="https://www.instagram.com/star.festaseeventos" target="_blank">
         <button>📷 Seguir no Instagram</button>
     </a>
 
-    <a href="http://www.google.com.br">
+    <a href="http://login.intelbras/ok.html">
         <button>✔ Liberar Wi‑Fi</button>
     </a>
 </div>
 </body>
 </html>
-tô
