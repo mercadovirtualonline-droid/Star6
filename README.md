@@ -1,4 +1,3 @@
-    
 
 <!DOCTYPE html>
 <html lang="pt-BR">
@@ -45,7 +44,7 @@ button:hover {
         <button>📷 Seguir no Instagram</button>
     </a>
 
-    <a href="http://login.intelbras/ok.html">
+    <a href="http://www.google.com.br/ok.html">
         <button>✔ Liberar Wi‑Fi</button>
     </a>
 </div>
