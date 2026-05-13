@@ -44,7 +44,7 @@ button:hover {
         <button>📷 Seguir no Instagram</button>
     </a>
 
-    <a href="http://www.google.com.br/ok.html">
+    <a href="http://www.google.com.br">
         <button>✔ Liberar Wi‑Fi</button>
     </a>
 </div>
